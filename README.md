@@ -2,10 +2,6 @@
 
 Simple serverless application built with AWS Lambda and Serverless Framework.
 
-## Description
-
-This project contains a single AWS Lambda function that returns a **Hello World!** response.
-
 ## Technologies
 
 - AWS Lambda
